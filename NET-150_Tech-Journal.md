@@ -8,7 +8,5 @@ This course introduces the basic fundamentals of computer networking and highlig
 
 
 ### Table of Contents:
-
-***
-### Labs
+* ### [[Labs]]
 
