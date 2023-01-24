@@ -14,7 +14,6 @@ In this lab, we used command-line tools such as ping, tracert, and nslookup in o
 ### Useful Commands
 (useful commands and other information here)
 
-test
 
 ### Any problems?
 One issue I ran into when completing the lab (as of 1/20/23) was that my Win 10 VM was not able to receive an IP address from the DHCP server/router (received an APIPA address) and therefore was unable to connect to the network.
