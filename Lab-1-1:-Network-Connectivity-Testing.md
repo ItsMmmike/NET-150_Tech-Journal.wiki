@@ -22,6 +22,8 @@ One issue I ran into when completing the lab (as of 1/20/23) was that my Win 10 
 
 After discussing with our professor, we determined that there was an issue with the router setup for the computer lab (ran out of IPs for VMs). Our workaround for this issue was to complete the lab using the command line on our host machines.
 
+**Update:** `Issue was resolved as of 1/24/23, VM can access the network through the bridged network.`
+
 ## Todo: (Page - Work In Progress...)
 
 > * Any commands or instructions that you found useful and will need to use again in the future.
