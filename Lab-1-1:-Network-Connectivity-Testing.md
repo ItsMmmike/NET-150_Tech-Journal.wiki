@@ -1,6 +1,8 @@
 ## Summary
 In this lab, we used command-line tools such as ping, tracert, and nslookup in order to introduce the concepts of IP addresses and hostnames as well as to test the network connectivity of our Windows 10 VM.
 
+***
+
 ### VM Config/Initial Setup
 (picture here)
 1. In VMware Workstation, click the `"VM"` tab
@@ -8,8 +10,10 @@ In this lab, we used command-line tools such as ping, tracert, and nslookup in o
 3. Select the `Network Adapter` setting
 4. Change the network connection from `NAT` to `Bridged` (this allows the VM to get its own unique IP)
 
+
 ### Useful Commands
 (useful commands and other information here)
+
 
 ### Any problems?
 One issue I ran into when completing the lab (as of 1/20/23) was that my Win 10 VM was not able to receive an IP address from the DHCP server/router (received an APIPA address) and therefore was unable to connect to the network.
