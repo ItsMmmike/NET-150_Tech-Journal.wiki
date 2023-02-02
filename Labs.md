@@ -4,3 +4,7 @@
 * [[Lab 2-2: Observing LAN Activity]]
 * [[Lab 3-1: ARP Observation]]
 * [[Lab 3-2: Exploring Broadcast Domains]]
+
+***
+
+* [[Lab_Template]]
