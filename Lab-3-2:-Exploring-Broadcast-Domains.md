@@ -1,4 +1,5 @@
 ## Summary
+In this lab we used Wireshark in order to analyze and better understand how broadcast domains work on a Level 2 LAN.
 
 ***
 
