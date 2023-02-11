@@ -3,9 +3,12 @@ In this lab we analyzed ARP using Wireshark in order to better understand how La
 
 ***
 
+## Takeaways
+My main takeaway for this lab is that ARP can be used to find and translate a device's MAC address to an IP address on the same local network. I would also like to note that when sending a ARP request to a device outside of the LAN, the destination of the request will return as your router or default gateway. The ARP request would continue being sent to routers outside of the network until it either reaches its destination or is dropped.
+
 ## Useful Commands/Instructions
 
-### Wireshark (how to use + filters for arp)
+### Wireshark (how to use + filters for ARP)
 
 Wireshark is an open-source network protocol analyzer tool that can be used to examine the traffic and packets on a given network. More details for installing Wireshark can be found [here](https://www.wireshark.org/download.html) on their download page (available on Windows, Mac, and Linux).
 
