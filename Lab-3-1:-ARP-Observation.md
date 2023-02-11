@@ -24,6 +24,10 @@ To stop the analysis, hit the red stop button located in the top left tab.
 
 From here we can analyze our collected packet information or save the analysis data into a pcap file for future use.
 
+![image](https://user-images.githubusercontent.com/113321364/218267177-b5768a4d-dad0-4b18-8dbf-fc3770a84cbc.png)
+
+Once we have collected our packets, we are able to see information such as the packet's source, destination, and protocol. A search filter can be applied to specify results from our capture. We can then select a packet to view more information such as the device's MAC address, protocol, frame data, etc. (This can be seen in the grey tab below)
+
 ### Wireshark ARP filter command
 
 ![image](https://user-images.githubusercontent.com/113321364/218236646-7192a659-7f30-42b6-a236-b656a859a7a5.png)
