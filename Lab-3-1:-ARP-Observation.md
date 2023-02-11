@@ -5,7 +5,21 @@ In this lab we analyzed ARP using Wireshark in order to better understand how La
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### Wireshark (how to use + filters for arp)
+
+Wireshark is an open-source network protocol analyzer tool that can be used to examine the traffic and packets on a given network. More details for installing Wireshark can be found [here](https://www.wireshark.org/download.html) on their download page (available on Windows, Mac, and Linux).
+
+![image](https://user-images.githubusercontent.com/113321364/218236646-7192a659-7f30-42b6-a236-b656a859a7a5.png)
+
+In Wireshark, you can use the `arp` filter
+
+### Windows/Linux Commands for clearing the ARP cache
+
+### **Windows:**
+To view the current ARP table on a Windows 10 machine, first open a command line terminal, then use the `arp -a` command to view the current list of ARP entries on your system. To delete the current ARP table, we can use the `arp -d` command.
+
+### **Linux:**
+To view the ARP cache on kali linux you can use the `arp -a` command to see a list of available ARP entries. In order to delete an ARP entry, first open a terminal window then type `sudo arp -d <ip address here>` in order to delete the specific ARP entry.
 
 ***
 
