@@ -13,3 +13,4 @@ In this lab we used Wireshark in order to analyze and better understand how broa
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
