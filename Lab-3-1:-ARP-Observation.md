@@ -11,13 +11,23 @@ Wireshark is an open-source network protocol analyzer tool that can be used to e
 
 ![image](https://user-images.githubusercontent.com/113321364/218238214-dff1fac2-16b6-431a-a94b-789c73e6ff5d.png)
 
-Once Wireshark has been installed onto your system, in order to begin first select the network interface to be analyzed, then select the blue Wireshark button on the top left to begin the network analysis.
+Once Wireshark has been installed onto your system, we can begin a network analysis by selecting the network interface to be analyzed, then select the blue Wireshark button on the top left to start analyzing network traffic.
 
-To stop the analysis, hit the red stop button 
+![image](https://user-images.githubusercontent.com/113321364/218240957-c150e688-5180-43f8-8ca1-0c75f0e4b903.png)
+
+To stop the analysis, hit the red stop button located in the top left tab. 
+
+![image](https://user-images.githubusercontent.com/113321364/218241006-c7e801e1-6615-48f3-a51b-665fd5ac170b.png)
+
+From here we can analyze our collected packet information or save the analysis data into a pcap file for future use.
+
+### Wireshark ARP filter command
 
 ![image](https://user-images.githubusercontent.com/113321364/218236646-7192a659-7f30-42b6-a236-b656a859a7a5.png)
 
 In Wireshark, you can use the `arp` filter to limit our analysis to contain only packet results with the arp protocol.
+
+***
 
 ### Windows/Linux Commands for clearing the ARP cache
 
