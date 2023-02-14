@@ -14,6 +14,12 @@ The purpose of this lab is to use Packet Tracer in order to become more familiar
 
 
 ***
+
+**Treat lab journal as reference, a "how-to cheat sheet" if you would.
+
+topics of elaboration should include: 
+* looking up config info on packet tracer devices
+
 ## Lab Screenshots:
 
 ![image](https://user-images.githubusercontent.com/113321364/218607015-46036592-056b-40aa-a1d1-d7b9ea6c957f.png)
@@ -42,3 +48,11 @@ PC | IP Address
 </html>
 
 (^^^above is table^^^)
+
+![image](https://user-images.githubusercontent.com/113321364/218611370-bd412f71-5834-4d1c-89ac-cc5a59a639fe.png)
+
+Talk about using switch command line interface + show commands on how to use (may need to rework screenshot in more smaller easier steps to follow along)
+
+![image](https://user-images.githubusercontent.com/113321364/218614030-bb823976-7e54-4ecf-b176-d0f210f8551c.png)
+
+** Screenshot of commands in the switch CLI being used to show the current MAC address table
