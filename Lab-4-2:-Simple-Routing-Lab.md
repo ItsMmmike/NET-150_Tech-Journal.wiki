@@ -33,8 +33,17 @@ In this lab, we use Packet Tracer in order to configure and observe a simple rou
 
 ### How to enter simulation mode in Packet Tracer?
 
+![image](https://user-images.githubusercontent.com/113321364/218649597-09e13b35-54ec-4aa0-9d96-c0e9d1f0557d.png)
+
+In order to enter the simulation mode in Packet Tracer, click on the "Simulation" button on the bottom-right corner of the screen. Alternatively, this mode can also be accessed using the `Shift + s` shortcut. 
 
 ### How set which types of packets you want to see in Simulation Mode?
+
+![image](https://user-images.githubusercontent.com/113321364/218651450-179b5588-8c3e-4cb1-9252-e180ca74ecc3.png)
+
+> 1. After opening the simulation panel, you can select the "Show All/None" option to enable or disable all simulated protocols.
+> 2. Click on the "Edit Filters" button to open an additional panel allowing you to choose which protocols to view  in Packet Tracer's simulation mode.
+> 3. Check or uncheck the protocol options to be viewed in the simulation. (In the example above, we apply a filter to view ICMP packets)
 
 ***
 
