@@ -48,3 +48,4 @@ In order to enter the simulation mode in Packet Tracer, click on the "Simulation
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
