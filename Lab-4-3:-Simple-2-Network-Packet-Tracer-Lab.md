@@ -9,9 +9,7 @@ In this lab we use Packet Tracer in order to build and observe a simple network 
 
 ### How to save the current running configuration on a router in Packet Tracer
 
-
-
-## Lab notes + show in journal: Be sure to turn on the ports on the router in order to allow network traffic to travel through the router. → they are off by default to prevent the switch from being used before it has been properly configured.
+Lab notes + show in journal: Be sure to turn on the ports on the router in order to allow network traffic to travel through the router. → they are off by default to prevent the switch from being used before it has been properly configured.
 
 
 ***
