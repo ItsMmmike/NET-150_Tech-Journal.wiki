@@ -31,7 +31,7 @@ In this lab, we use Packet Tracer in order to configure and observe a simple rou
 > 2. Under "config", navigate to the interface you want to configure (In this case, interface fa0/1)
 > 3. Input the IPv4 Address and the Subnet Mask.
 
-### How to enter simulation mode in Packet Tracer?
+### How to enter Simulation Mode in Packet Tracer?
 
 ![image](https://user-images.githubusercontent.com/113321364/218649597-09e13b35-54ec-4aa0-9d96-c0e9d1f0557d.png)
 
