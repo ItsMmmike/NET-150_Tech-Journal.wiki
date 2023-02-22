@@ -21,12 +21,23 @@ Connected Devices | Interface | IP Address/Default Gateways
 Switch-PT Switch0 | fa0/0 | 192.168.0.1/24
 PC-PT PC3 | fa1/0 | 192.168.1.1/24
 PC-PT Ping Me | fa2/0 | 192.168.2.1/24
-
 </div></b><!--EndFragment-->
 </body>
 </html>
 
-In this lab, I configured the IP Addressing Scheme for devices connected to the routers such that 192.168.0.X, X = 2-254 (reword this)
+In this lab, I configured the IP Addressing Scheme for devices connected to the routers such that there are three separate networks 
+Additionally I set the addressing scheme for hosts on each network such that they are 192.168.0.X, where X = 2-254 (range for my Host IPs)
+
+### How to Add Interface Modules to a Packet Tracer Cisco Router
+
+![image](https://user-images.githubusercontent.com/113321364/220662598-86aa8b8a-9300-4fb0-807e-7642c645e289.png)
+
+Using an `Empty PT-Switch/Router` in Packet Tracer, you can install additional modules which can add additional interface ports (such as ethernet ports) and functionality to the device.
+> 1. To install a module, first select the device and navigate to the "`Physical`" tab. 
+> 2. Once in the Physical Device View, turn off the device using the power switch.
+> 3. Under the "`Modules`" tab on the left, select an interface module and drag it into an empty slot on the Router/Switch, starting from right to left. (For this example we are installing the `PT-ROUTER-NM-1CFE` module)
+> 4. After installing the module, power on the device using the power switch.
+
 
 ***
 
