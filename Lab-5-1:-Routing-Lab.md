@@ -5,7 +5,28 @@ In this lab we learned how to configure and observe a simple routed network in o
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### Routing Lab Network Setup
+
+![image](https://user-images.githubusercontent.com/113321364/220513256-4ce7c7b1-c4cb-4a58-a4a5-c90de9add6fa.png)
+
+
+IP table: (from left to right)
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a7c8791f-7fff-b9e7-e6f9-2d04239a5f41"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Connected Devices | Interface | IP Address/Default Gateways
+-- | -- | --
+Switch-PT Switch0 | fa0/0 | 192.168.0.1/24
+PC-PT PC3 | fa1/0 | 192.168.1.1/24
+PC-PT Ping Me | fa2/0 | 192.168.2.1/24
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+In this lab, I configured the IP Addressing Scheme for devices connected to the routers such that 192.168.0.X, X = 2-254 (reword this)
 
 ***
 
