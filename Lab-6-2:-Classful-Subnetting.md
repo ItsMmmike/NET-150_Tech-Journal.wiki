@@ -57,9 +57,16 @@ Joyce-Skiff (2 Hosts) | 192.168.1.128 | 192.168.1.159 | 129-158 | /27
 2. `enable`(grants exec privileges)
 3. `config terminal` (allows the user to make changes to the terminal configuration
 4. `interface <interface here>`
-5. `ip address <IP> <Subnet Mask>`
-6. `no shutdown` (changes port status to "on")
+5. `ip address <IP> <Subnet Mask>` (sets IP address of the current interface)
+6. `clock rate <speed>` (sets the clock rate speed of the serial interface)
+7. `no shutdown` (changes port status to "on")
 
+### How to configure RIP on a Cisco router
+1. Press `enter` to access the router's CLI
+2. `enable`
+3. 'config terminal`
+4. `router rip`
+5. `network <Net ID>` (IP address of the network to be advertised)
 
 ***
 
