@@ -71,3 +71,4 @@ Joyce-Skiff (2 Hosts) | 192.168.1.128 | 192.168.1.159 | 129-158 | /27
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
