@@ -29,7 +29,7 @@ Joyce-Skiff (2 Hosts) | 192.168.1.128 | 192.168.1.159 | 129-158 | /27
 
 ### How to add a serial module to a Cisco router in Packet Tracer:
 
-(pic)
+![image](https://user-images.githubusercontent.com/113321364/222328788-af3f2d07-b90a-41ea-8f13-1ea56b43ce80.png)
 
 > 1. Select the router and navigate to the physical tab
 > 2. Turn off router
@@ -43,7 +43,22 @@ Joyce-Skiff (2 Hosts) | 192.168.1.128 | 192.168.1.159 | 129-158 | /27
 4. `interface <interface here>`
 5. `no shutdown` (changes port status to "on")
 
-> Remember to `copy run start` to save the current running config
+> Remember that you can use `copy run start` to save the current running config
+
+### Configuring a Serial Connection on a Cisco Router
+* In the Config menu, select the Serial interface to be configured
+* Set the clock Rate of the two serial router interfaces to be the same (ex. 64000)
+* Next Set the IP address and Subnet Mask of the interface
+* Navigate to the RIP routing menu and configure RIP to advertise the Net ID of the current network by adding an IP address into the routing table (ex. 192.168.1.0)
+* Switch back to the serial interface menu and turn on the port
+
+### How to configure a serial port on a Cisco router using the CLI
+1. Press `enter` to access the router's CLI
+2. `enable`(grants exec privileges)
+3. `config terminal` (allows the user to make changes to the terminal configuration
+4. `interface <interface here>`
+5. `ip address <IP> <Subnet Mask>`
+6. `no shutdown` (changes port status to "on")
 
 
 ***
