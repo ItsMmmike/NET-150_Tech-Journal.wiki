@@ -36,7 +36,20 @@ NA-Mumbai | 2 | /30 | 4 | 172.16.12.112 | 172.16.12.113 | 172.16.12.114 | 172.16
 > 4. Turn on Router
 
 ### How to configure RIPv2 on a Cisco Router using the CLI (also GUI)
-(pic)
+
+![image](https://user-images.githubusercontent.com/113321364/223478454-85f5c1bb-2445-4933-af80-cbcf478111bb.png)
+
+
+> 1. Under CLI, press enter to access the router's CLI
+> 2. enable
+> 3. config terminal
+> 4. router rip
+> 5. version 2 (Changes current RIP version to RIPv2)
+> 6. network <Net ID> (IP address of the network to be advertised)
+> 7. end (exits terminal)
+> 8. enter (enters back to exec mode)
+> 9. copy run start (saves current config to NVRAM)
+> 10. Power cycle router
 
 ** Note RIPv2 is needed for this network since RIPv1 not work with classless subnets used by VLSM. (RIPv1 only handles classful networks ex. /8, /16, /24)
 
