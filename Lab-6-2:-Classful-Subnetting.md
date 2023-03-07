@@ -64,7 +64,7 @@ Joyce-Skiff (2 Hosts) | 192.168.1.128 | 192.168.1.159 | 129-158 | /27
 ### How to configure RIP on a Cisco router
 1. Press `enter` to access the router's CLI
 2. `enable`
-3. 'config terminal`
+3. `config terminal`
 4. `router rip`
 5. `network <Net ID>` (IP address of the network to be advertised)
 
