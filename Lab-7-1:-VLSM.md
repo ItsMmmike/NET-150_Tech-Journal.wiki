@@ -26,13 +26,22 @@ NA-Mumbai | 2 | /30 | 4 | 172.16.12.112 | 172.16.12.113 | 172.16.12.114 | 172.16
 </body>
 </html>
 
-### How to install additional Ethernet ports on a Cisco Router in Packet Tracer
-(pic)
+### How to install additional Ethernet ports on a Cisco Router (ISR4331) in Packet Tracer 
 
+![image](https://user-images.githubusercontent.com/113321364/223470668-7394c766-7824-4de8-85b2-3b09007a058f.png)
+
+> 1. On the router, go to the Physical tab
+> 2. Turn off router
+> 3. Under modules, select the G-Bit interface module (GIC-T Module) and install it onto the bottom SFP interface
+> 4. Turn on Router
 
 ### How to configure RIPv2 on a Cisco Router using the CLI (also GUI)
 (pic)
 
+** Note RIPv2 is needed for this network since RIPv1 not work with classless subnets used by VLSM. (RIPv1 only handles classful networks ex. /8, /16, /24)
+
+
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
