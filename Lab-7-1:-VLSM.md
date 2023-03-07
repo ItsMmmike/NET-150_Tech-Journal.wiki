@@ -5,7 +5,7 @@ In this lab we use Packet Tracer in order to model a subnetted Class B network i
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### place holder here
 
 ***
 
