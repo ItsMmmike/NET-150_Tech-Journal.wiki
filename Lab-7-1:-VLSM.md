@@ -6,7 +6,8 @@ In this lab we use Packet Tracer in order to model a subnetted Class B network i
 ## Useful Commands/Instructions
 
 ### Completed Network Diagram
-(pic here)
+
+![image](https://user-images.githubusercontent.com/113321364/223553008-de029465-2c81-42fb-a2c3-a01cee75bba3.png)
 
 ### VLSM Subnet Table
 <html>
