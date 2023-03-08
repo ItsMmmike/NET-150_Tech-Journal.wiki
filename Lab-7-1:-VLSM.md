@@ -30,7 +30,7 @@ NA-Mumbai | 2 | /30 | 4 | 172.16.12.112 | 172.16.12.113 | 172.16.12.114 | 172.16
 </body>
 </html>
 
-### How to install additional Ethernet ports on a Cisco Router (ISR4331) in Packet Tracer 
+### How to install additional SFP Ethernet adapter on a Cisco Router (ISR4331) in Packet Tracer 
 
 ![image](https://user-images.githubusercontent.com/113321364/223470668-7394c766-7824-4de8-85b2-3b09007a058f.png)
 
