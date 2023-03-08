@@ -3,7 +3,8 @@ In this lab we use Packet Tracer in order to model a subnetted Class B network i
 
 ***
 ## Takeaways 
-
+Overall I thought that this lab was helpful in teaching me how to use VLSM as it provided me with a good opportunity to work hands on, and apply my knowledge from class. In the first deliverable of this lab, I found it especially useful to create a subnet table since it allowed me to figure out what IP ranges to assign each subnet and it was helpful as a quick reference as I was implementing the subnets into my network.
+Additionally, I found it helpful figuring out how to configure RIPv2 on the Packet Tracer routers as I was not able to properly connect my network since RIPv1 did not support classless subnetting (i.e VLSM).
 
 ## Useful Commands/Instructions
 
