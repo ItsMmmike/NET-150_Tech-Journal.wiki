@@ -10,6 +10,7 @@
 * [[Lab 5-1: Routing Lab]]
 * [[Lab 6-2: Classful Subnetting]]
 * [[Lab 7-1: VLSM]]
+* [[Lab 8-1: More Static Routes]]
 
 ***
 
