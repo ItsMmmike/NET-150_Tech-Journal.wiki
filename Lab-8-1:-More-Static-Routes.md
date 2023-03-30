@@ -27,9 +27,12 @@ Test Machine | 192.168.3.8/30 | 255.255.255.252 | 192.168.3.9 | 192.168.3.10 | 1
 </body>
 </html>
 
+
+***
+
 ### How to show the current routing table configuration on a Cisco Router (in Packet Tracer)
 
-![image](https://user-images.githubusercontent.com/113321364/228964363-de9ffa0a-eee3-463a-9d6a-9fffb02a2084.png)
+![image](https://user-images.githubusercontent.com/113321364/228971936-759b7412-9d34-4755-8e6f-fae6917f6454.png)
 
 > 1. Select the router and navigate to the CLI menu and enter the following commands below:
 > 2. Press `Enter` to enter the switch CLI
@@ -37,9 +40,15 @@ Test Machine | 192.168.3.8/30 | 255.255.255.252 | 192.168.3.9 | 192.168.3.10 | 1
 > 4. `show ip route`
 
 ### How to configure static routes on a Cisco Router
-(pic)
-1.
+When using static routes on a network, it is important to configure routes for every other network connected to your router. To configure a static route we need the `network ID `and the `subnet mask` of the network we want to connect as well as the location of for our `next hop`. After completing these steps, we can select 'Add' to add a new static route to the routing table.
+
+![image](https://user-images.githubusercontent.com/113321364/228971629-2446d3f3-0160-498d-98e9-1b4446e023dd.png)
+
+There are two methods for configuring a static route's next hop in Packet Tracer:
+> 1. Port - If using port, we want to specify the starting port location for our next hop (located on our router being configured)
+> 2. IP -  If using IP, we want to specify the IP of the destination interface port (located on the next hop router) (**This method is shown in the example above)
 
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
