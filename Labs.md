@@ -11,6 +11,8 @@
 * [[Lab 6-2: Classful Subnetting]]
 * [[Lab 7-1: VLSM]]
 * [[Lab 8-1: More Static Routes]]
+* [[Lab 10-1: RIP Lab]]
+* [[Lab 10-2: Static Routes, RIP Routing, and VLANs]]
 
 ***
 
