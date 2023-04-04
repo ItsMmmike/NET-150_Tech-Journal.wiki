@@ -40,3 +40,5 @@ To view the current routing table on Cisco Router, first go to the Router's CLI:
 ***
 
 ## Any Problems?
+
+N/A - (Did not encounter any significant problems in this lab)
