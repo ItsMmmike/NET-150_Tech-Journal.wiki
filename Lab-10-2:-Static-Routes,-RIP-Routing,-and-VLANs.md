@@ -22,6 +22,22 @@ CLI Method:
 4. `vlan <VLAN_ID_Here>` (**This command is used to create/select a VLAN. This should be a number between 1-4096)
 5. `name <Name_of_VLAN_Here>` (Used to name the selected VLAN)
 
+### How to assign a port to a VLAN
+Once a VLAN is created, we can then assign interface ports to a particular VLAN.
+
+(pic)
+GUI Method:
+1. Under `Config`, select an Interface Port
+2. In the Interface Port menu, select the drop down menu next to VLAN and choose a VLAN to assign to the port
+
+CLI Method:
+1. Press `Enter`
+2. `enable`
+3. `configure terminal`
+4. `interface <Interface_Name_Here>`
+5. `switchport access vlan <VLAN_ID_Number>`
+
+
 ***
 
 ## Any Problems?
