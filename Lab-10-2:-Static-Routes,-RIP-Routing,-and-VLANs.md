@@ -49,3 +49,4 @@ Once a VLAN is created, we can then assign interface ports to a particular VLAN.
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
