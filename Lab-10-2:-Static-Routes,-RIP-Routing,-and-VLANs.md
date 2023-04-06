@@ -54,10 +54,9 @@ Once a VLAN is created, we can then assign interface ports to a particular VLAN.
 2. `enable`
 3. `show vlan`
 
-### How to enable routing between routers using static routing and RIP routing
-In order to establish a connection between routers using static routing and RIP routing, static routes must be set on the RIP routers to enable packets to be routed to the networks using static routing.
-
 ***
 
 ## Any Problems?
-N/A - (Did not encounter any significant problems in this lab)
+
+### How to enable routing between routers using static routing and RIP routing
+In order to establish a connection between routers using static routing and RIP routing, static routes must be set on the RIP routers to enable packets to be routed to the networks using static routing.
