@@ -13,6 +13,8 @@
 * [[Lab 8-1: More Static Routes]]
 * [[Lab 10-1: RIP Lab]]
 * [[Lab 10-2: Static Routes, RIP Routing, and VLANs]]
+* [[Lab 11-1: VLANs in Packet Tracer Part 1]]
+* [[Lab 11-2: VLANs in Packet Tracer Part 2]]
 
 ***
 
