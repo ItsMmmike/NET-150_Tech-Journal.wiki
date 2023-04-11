@@ -11,7 +11,8 @@ In this lab we configure a model network in Packet Tracer in order to learn the 
 
 ### How to Configure a Router on a Stick
 
-(pic)
+![image](https://user-images.githubusercontent.com/113321364/231221642-32db8b26-f579-4f5f-92d1-ac6de66d58dc.png)
+
 1. To configure a Router on a Stick (ROAS), first connect a router to an existing VLAN configured Switch via a Trunk Port.
 2. Then on both the router and switch define any necessary VLANs in the VLAN Database
 
