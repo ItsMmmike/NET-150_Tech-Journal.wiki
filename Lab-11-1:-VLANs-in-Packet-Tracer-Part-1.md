@@ -5,17 +5,21 @@ In this lab we configure a model network in Packet Tracer in order to learn the 
 
 ## Useful Commands/Instructions
 
+### Screenshot of My Completed Lab Network Diagram Pt. 1
+
+![image](https://user-images.githubusercontent.com/113321364/231076761-e71e74e2-e7e4-46e2-a2c3-e83b969f0782.png)
+
+
 ### How to create VLANs on a switch
 
 ![image](https://user-images.githubusercontent.com/113321364/231072021-c13c59a2-521a-458b-8706-6ea981a7f932.png)
 
 CLI Method:
-
-Press Enter (enters the switch interface)
-enable
-configure terminal
-vlan <VLAN_ID_Here> (**This command is used to create/select a VLAN. This should be a number between 1-4096)
-name <Name_of_VLAN_Here> (Used to name the selected VLAN)
+1. Press Enter (enters the switch interface)
+2. enable
+3. configure terminal
+4. vlan <VLAN_ID_Here> (**This command is used to create/select a VLAN. This should be a number between 1-4096)
+5. name <Name_of_VLAN_Here> (Used to name the selected VLAN)
 
 > Note: The "show vlan" command can be used in Exec mode to view available ports and VLANs on the switch.
 
