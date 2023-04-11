@@ -20,6 +20,7 @@ In this lab we configure a model network in Packet Tracer in order to learn the 
 ## Any Problems?
 
 ### How to Remove the Configuration Native for a VLAN Sub-interface (**Fix for Lab Misconfiguration) 
+(add explanation for why we needed fix)
 
 ![image](https://user-images.githubusercontent.com/113321364/231203965-36319d9f-cbeb-43be-8693-e617bfaadaaa.png)
 
