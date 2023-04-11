@@ -57,3 +57,4 @@ A Router on a Stick (ROAS) is a networking method primarily used to allow multip
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
