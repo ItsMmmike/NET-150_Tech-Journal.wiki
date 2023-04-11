@@ -24,10 +24,10 @@ The original configuration for the router Sub-interface was set for native VLAN 
 
 ![image](https://user-images.githubusercontent.com/113321364/231203965-36319d9f-cbeb-43be-8693-e617bfaadaaa.png)
 
-1. First navigate to the router CLI interface
-2. `Enter`
-3. `enable`
-4. `config t`
-5. `interface <sub_interface_name, ex. fa0/0.10>`
-6. `encapsulation dot1Q 10`
-7. `ip address <interface_IP_address> <subnet_mask>`
+> 1. First navigate to the router CLI interface
+> 2. `Enter`
+> 3. `enable`
+> 4. `config t`
+> 5. `interface <sub_interface_name, ex. fa0/0.10>`
+> 6. `encapsulation dot1Q 10`
+> 7. `ip address <interface_IP_address> <subnet_mask>`
