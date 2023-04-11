@@ -13,14 +13,14 @@ In this lab we configure a model network in Packet Tracer in order to learn the 
 
 (pic)
 1. To configure a Router on a Stick (ROAS), first connect a router to an existing VLAN configured Switch via a Trunk Port.
-2. Then on both the router and switch
+2. Then on both the router and switch configure any necessary VLANs
 
 ***
 
 ## Any Problems?
 
 ### How to Remove the Configuration Native for a VLAN Sub-interface (**Fix for Lab Misconfiguration) 
-(add explanation for why we needed fix)
+The original configuration for the router Sub-interface was set for native VLAN traffic. This means all untagged/non-native VLAN traffic will be dropped which prevents some VLAN workstations from being able to communicate with one another. The fix below removes the VLAN configuration for one of the affected router sub-interfaces and reconfigures it without the native setting. (Also remember to reconfigure the IP address after resetting the sub-interface).
 
 ![image](https://user-images.githubusercontent.com/113321364/231203965-36319d9f-cbeb-43be-8693-e617bfaadaaa.png)
 
