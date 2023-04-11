@@ -13,7 +13,7 @@ In this lab we configure a model network in Packet Tracer in order to learn the 
 
 (pic)
 1. To configure a Router on a Stick (ROAS), first connect a router to an existing VLAN configured Switch via a Trunk Port.
-2. Then on both the router and switch configure any necessary VLANs
+2. Then on both the router and switch define any necessary VLANs in the VLAN Database
 
 ***
 
