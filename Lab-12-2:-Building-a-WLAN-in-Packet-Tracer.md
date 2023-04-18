@@ -30,7 +30,7 @@ Web Server | FE0 | 192.168.30.15 | 255.255.255.0 | 192.168.30.1
 </body>
 </html>
 
-> ** Note-to-Self: Make sure to configure all IP addresses + router configurations properly! (Using labels and IP Addressing Tables can help)
+> **Note: Make sure to configure all IP addresses + router configurations properly! (Using labels and IP Addressing Tables can help)
 
 ***
 
@@ -81,9 +81,9 @@ Web Server | FE0 | 192.168.30.15 | 255.255.255.0 | 192.168.30.1
 6. Under Wireless Security, select `WPA2-Personal` for security type
 7. Enter the password for the Pre-shared Key
 8. After confirming your profile settings, click `Save` then `Connect to Network`
-9. Verify Wireless Network Connectivity **(Both `Signal Strength` and `Link Quality` should indicate a strong connection)
+9. Verify Wireless Network Connectivity (See Image Above ^^^)
 
-You can verify the strength of the wireless connection by looking at the network's Signal Strength and Link Quality.
+> **Note: You can verify the strength of the wireless connection by looking at the network's Signal Strength and Link Quality.
 
 ***
 
