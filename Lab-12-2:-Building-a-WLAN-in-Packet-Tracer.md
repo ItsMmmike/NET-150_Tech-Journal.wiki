@@ -76,7 +76,8 @@ Web Server | FE0 | 192.168.30.15 | 255.255.255.0 | 192.168.30.1
 1. Select a wireless client device (Laptop1) > Desktop > PC Wireless
 2. Click on the `Profiles` tab
 3. Select "New" and input a name for the new profile (ex. "Wireless Access")
-4. Select `Advanced Setup` and manually enter the SSID of our Wireless Network (This is because we had initially disabled the SSID Broadcast on our Wireless Router, which means that we'll have to manually create a network profile ourselves)
+4. Select `Advanced Setup` and manually enter the SSID of our Wireless Network 
+> **Note: This is because we had initially disabled the SSID Broadcast on our Wireless Router, which means that we'll have to manually create a network profile ourselves
 5. Under Network Settings, choose `Obtain network settings automatically (DHCP)`
 6. Under Wireless Security, select `WPA2-Personal` for security type
 7. Enter the password for the Pre-shared Key
